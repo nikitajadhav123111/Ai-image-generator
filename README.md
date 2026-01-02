@@ -1,143 +1,70 @@
-# Ai-image-generator
-# AI Image Generator 🎨⚡
+# Getting Started with Create React App
 
-A simple AI Image Generation web application that uses **NVIDIA AI APIs** to generate images from text prompts. The project is built with **HTML, CSS, JavaScript, React, Node.js, and Express.js**, focusing on clean structure and easy understanding.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-This project is beginner-friendly and suitable for learning how to connect a frontend with an AI-powered backend.
+## Available Scripts
 
----
+In the project directory, you can run:
 
-## 🚀 Features
+### `npm start`
 
-* Generate images from text prompts
-* Uses NVIDIA AI Image Generation API
-* Simple and clean user interface
-* React-based frontend
-* Node.js + Express.js backend
-* Easy to customize and extend
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
----
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-## 🧰 Tech Stack
+### `npm test`
 
-### Frontend
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-* HTML
-* CSS
-* JavaScript
-* React
+### `npm run build`
 
-### Backend
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-* Node.js
-* Express.js
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-### AI Service
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-* NVIDIA Image Generation API
+### `npm run eject`
 
----
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-## 📂 Project Structure
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-```
-ai-image-generator/
-│── client/                 # React frontend
-│   ├── src/
-│   │   ├── components/
-│   │   ├── App.js
-│   │   ├── index.js
-│   ├── public/
-│── server/                 # Backend (Node + Express)
-│   ├── routes/
-│   ├── server.js
-│── .env                     # Environment variables (API keys)
-│── package.json
-│── README.md
-```
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
----
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## ⚙️ Installation
+## Learn More
 
-### 1️⃣ Clone the Repository
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-```bash
-git clone https://github.com/your-username/ai-image-generator.git
-cd ai-image-generator
-```
+To learn React, check out the [React documentation](https://reactjs.org/).
 
----
+### Code Splitting
 
-### 2️⃣ Backend Setup
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-```bash
-cd server
-npm install
-```
+### Analyzing the Bundle Size
 
-Create a `.env` file in the `server` folder:
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-```
-NVIDIA_API_KEY=your_nvidia_api_key_here
-```
+### Making a Progressive Web App
 
-Start the backend server:
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-```bash
-npm start
-```
+### Advanced Configuration
 
----
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### 3️⃣ Frontend Setup
+### Deployment
 
-```bash
-cd client
-npm install
-npm start
-```
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-The app will run at:
+### `npm run build` fails to minify
 
-```
-http://localhost:3000
-```
-
----
-
-## ▶️ How It Works
-
-1. User enters a text prompt in the UI
-2. React frontend sends the prompt to the backend
-3. Express server calls the NVIDIA Image Generation API
-4. Generated image is returned and displayed on the screen
-
----
-
-## 🖼️ Example Prompts
-
-* "A futuristic robot standing in a city"
-* "A cat wearing sunglasses, digital art"
-* "Mountain landscape during sunset"
-
----
-
-## 🔧 Configuration
-
-You can change:
-
-* API request parameters
-* Image size
-* Prompt settings
-
-These settings are handled in the backend API route.
-
-
-
-
-
-
-
-
-
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
